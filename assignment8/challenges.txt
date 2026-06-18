@@ -1,0 +1,1 @@
+One challenge I faced was finding the correct XPath for the OWASP Top 10 list. At first, Selenium was not finding the list on the main project page, so I tested what page source Selenium could see. I resolved this by using the specific OWASP Top 10 2025 page and then using XPath to find the ordered list after the Top 10 heading.

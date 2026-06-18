@@ -1,0 +1,13 @@
+Task 5: Ethical Web Scraping
+
+1. Which sections of the website are restricted for crawling?
+
+Wikipedia blocks some areas from being crawled. Examples include parts of the site related to APIs, special pages, and certain administrative pages. The robots.txt file also blocks some specific bots from accessing the site.
+
+2. Are there specific rules for certain user agents?
+
+Yes. Some user agents have their own rules. For example, MJ12bot is completely blocked from crawling Wikipedia. Different bots may have different permissions based on the robots.txt file.
+
+3. Reflection
+
+Websites use robots.txt to tell web crawlers which parts of a website they should or should not access. This helps protect the website from unnecessary traffic and prevents bots from accessing pages that are not intended for scraping. Following robots.txt is an important part of ethical web scraping because it shows respect for the website owner's rules and resources.

@@ -1,0 +1,12 @@
+function: say_hello
+positional parameters: none
+keyword parameters: none
+return: None
+function: return_true
+positional parameters: (1, 2, 3, 'python')
+keyword parameters: none
+return: True
+function: keyword_function
+positional parameters: none
+keyword parameters: {'name': 'John', 'age': 25}
+return: <function logger_decorator at 0x104d9a2a0>
